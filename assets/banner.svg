@@ -1,0 +1,270 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <!-- Gradient backgrounds -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="50%" style="stop-color:#161b22"/>
+      <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+    
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff"/>
+      <stop offset="50%" style="stop-color:#a371f7"/>
+      <stop offset="100%" style="stop-color:#f78166"/>
+    </linearGradient>
+    
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e"/>
+      <stop offset="100%" style="stop-color:#6e7681"/>
+    </linearGradient>
+
+    <!-- Animated gradient for moving elements -->
+    <linearGradient id="pulseGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.3"/>
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:0.6"/>
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:0.3"/>
+    </linearGradient>
+
+    <!-- Grid pattern -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="url(#pulseGradient)" stroke-width="0.5"/>
+    </pattern>
+
+    <!-- Floating particles animation -->
+    <style>
+      @keyframes float {
+        0%, 100% { transform: translateY(0) translateX(0); opacity: 0.4; }
+        25% { transform: translateY(-20px) translateX(10px); opacity: 0.8; }
+        50% { transform: translateY(-10px) translateX(-5px); opacity: 0.6; }
+        75% { transform: translateY(-30px) translateX(15px); opacity: 0.9; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.3; r: 3; }
+        50% { opacity: 0.8; r: 6; }
+      }
+      @keyframes slideIn {
+        0% { opacity: 0; transform: translateX(-50px); }
+        100% { opacity: 1; transform: translateX(0); }
+      }
+      @keyframes glow {
+        0%, 100% { filter: drop-shadow(0 0 5px #58a6ff); }
+        50% { filter: drop-shadow(0 0 20px #a371f7); }
+      }
+      @keyframes rotate {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes shimmer {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(100%); }
+      }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  <rect width="1200" height="300" fill="url(#grid)" opacity="0.3"/>
+
+  <!-- Animated floating geometric shapes (background layer) -->
+  <g opacity="0.15">
+    <!-- Hexagons floating -->
+    <polygon points="600,150 620,157 620,171 600,178 580,171 580,157" fill="#58a6ff">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 50,-30; -30,20; 0,0" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.3;0.1" dur="20s" repeatCount="indefinite"/>
+    </polygon>
+    
+    <polygon points="200,80 215,85 215,95 200,100 185,95 185,85" fill="#a371f7">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -40,20; 30,-15; 0,0" dur="18s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.25;0.1" dur="18s" repeatCount="indefinite"/>
+    </polygon>
+    
+    <polygon points="1000,220 1012,226 1012,238 1000,244 988,238 988,226" fill="#f78166">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 30,-25; -20,15; 0,0" dur="22s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.3;0.1" dur="22s" repeatCount="indefinite"/>
+    </polygon>
+
+    <!-- Circles with pulse -->
+    <circle cx="150" cy="150" r="4" fill="#58a6ff">
+      <animate attributeName="r" values="4;8;4" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.6;0.2" dur="3s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 20,-10; -15,15; 0,0" dur="15s" repeatCount="indefinite"/>
+    </circle>
+    
+    <circle cx="1050" cy="100" r="3" fill="#a371f7">
+      <animate attributeName="r" values="3;7;3" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.5;0.2" dur="2.5s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0; -25,15; 20,-10; 0,0" dur="17s" repeatCount="indefinite"/>
+    </circle>
+    
+    <circle cx="300" cy="250" r="5" fill="#f78166">
+      <animate attributeName="r" values="5;9;5" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.5;0.15" dur="4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 15,-20; -10,10; 0,0" dur="19s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Squares rotating -->
+    <rect x="900" y="50" width="12" height="12" fill="#58a6ff" transform-origin="906 56">
+      <animateTransform attributeName="transform" type="rotate" values="0 906 56; 360 906 56" dur="12s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0; -30,20; 25,-15; 0,0" dur="16s" repeatCount="indefinite" additive="sum"/>
+      <animate attributeName="opacity" values="0.1;0.3;0.1" dur="16s" repeatCount="indefinite"/>
+    </rect>
+    
+    <rect x="400" y="200" width="8" height="8" fill="#a371f7" transform-origin="404 204">
+      <animateTransform attributeName="transform" type="rotate" values="0 404 204; -360 404 204" dur="10s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 20,-25; -15,10; 0,0" dur="14s" repeatCount="indefinite" additive="sum"/>
+      <animate attributeName="opacity" values="0.1;0.25;0.1" dur="14s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Triangles -->
+    <polygon points="750,50 760,65 740,65" fill="#f78166">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 10,-30; -20,15; 0,0" dur="21s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.2;0.1" dur="21s" repeatCount="indefinite"/>
+    </polygon>
+    
+    <polygon points="1100,180 1110,195 1090,195" fill="#58a6ff">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -15,20; 10,-10; 0,0" dur="13s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.2;0.1" dur="13s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+
+  <!-- Animated connecting lines (network visualization) -->
+  <g stroke="url(#pulseGradient)" stroke-width="1" fill="none" opacity="0.2">
+    <path d="M100,150 Q300,100 500,150 T900,150">
+      <animate attributeName="stroke-dasharray" values="0,1000; 1000,0; 0,1000" dur="8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M100,200 Q400,250 700,180 T1100,200">
+      <animate attributeName="stroke-dasharray" values="1000,0; 0,1000; 1000,0" dur="10s" repeatCount="indefinite"/>
+    </path>
+    <path d="M200,80 Q500,50 800,100">
+      <animate attributeName="stroke-dasharray" values="0,1000; 1000,0; 0,1000" dur="6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Pulsing rings (data flow visualization) -->
+  <g fill="none" stroke-width="2">
+    <circle cx="600" cy="150" r="80" stroke="#58a6ff" opacity="0.3">
+      <animate attributeName="r" values="80;120;80" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.05;0.3" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="150" r="100" stroke="#a371f7" opacity="0.2">
+      <animate attributeName="r" values="100;140;100" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.03;0.2" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="150" r="120" stroke="#f78166" opacity="0.15">
+      <animate attributeName="r" values="120;160;120" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.02;0.15" dur="6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Floating VM/Server icons (small animated cards) -->
+  <g font-family="system-ui, sans-serif" font-size="10" fill="#8b949e" opacity="0.4">
+    <!-- Card 1 -->
+    <g transform="translate(100, 20)">
+      <rect x="0" y="0" width="60" height="40" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <rect x="5" y="5" width="12" height="12" rx="2" fill="#58a6ff" opacity="0.8">
+        <animate attributeName="opacity" values="0.8;1;0.8" dur="2s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="22" y="5" width="12" height="12" rx="2" fill="#a371f7" opacity="0.6">
+        <animate attributeName="opacity" values="0.6;1;0.6" dur="2s" repeatCount="indefinite" begin="0.5s"/>
+      </rect>
+      <rect x="39" y="5" width="16" height="6" rx="1" fill="#8b949e" opacity="0.4"/>
+      <rect x="5" y="22" width="50" height="4" rx="1" fill="#30363d"/>
+      <rect x="5" y="28" width="35" height="4" rx="1" fill="#30363d"/>
+      <animateTransform attributeName="transform" type="translate" values="100,20; 120,10; 90,25; 100,20" dur="15s" repeatCount="indefinite"/>
+    </g>
+    
+    <!-- Card 2 -->
+    <g transform="translate(1040, 240)">
+      <rect x="0" y="0" width="55" height="35" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <rect x="5" y="5" width="10" height="10" rx="2" fill="#f78166" opacity="0.8">
+        <animate attributeName="opacity" values="0.8;1;0.8" dur="1.8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="20" y="5" width="10" height="10" rx="2" fill="#58a6ff" opacity="0.6">
+        <animate attributeName="opacity" values="0.6;1;0.6" dur="1.8s" repeatCount="indefinite" begin="0.4s"/>
+      </rect>
+      <rect x="35" y="5" width="15" height="5" rx="1" fill="#8b949e" opacity="0.4"/>
+      <rect x="5" y="20" width="45" height="3" rx="1" fill="#30363d"/>
+      <animateTransform attributeName="transform" type="translate" values="1040,240; 1060,230; 1030,250; 1040,240" dur="13s" repeatCount="indefinite"/>
+    </g>
+    
+    <!-- Card 3 -->
+    <g transform="translate(50, 230)">
+      <rect x="0" y="0" width="50" height="30" rx="3" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <circle cx="12" cy="10" r="5" fill="#a371f7" opacity="0.8">
+        <animate attributeName="opacity" values="0.8;1;0.8" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="30" cy="10" r="5" fill="#58a6ff" opacity="0.6">
+        <animate attributeName="opacity" values="0.6;1;0.6" dur="2.2s" repeatCount="indefinite" begin="0.6s"/>
+      </circle>
+      <rect x="5" y="20" width="40" height="3" rx="1" fill="#30363d"/>
+      <animateTransform attributeName="transform" type="translate" values="50,230; 70,220; 40,240; 50,230" dur="17s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- Main Title - FOREGROUND (high z-index via painting order) -->
+  <g style="filter: drop-shadow(0 4px 24px rgba(88, 166, 255, 0.5));">
+    <text x="600" y="135" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="48" font-weight="800" fill="url(#textGradient)" style="animation: slideIn 1s ease-out, glow 3s ease-in-out infinite;">
+      Awesome Server & Desktop Virtualization
+    </text>
+  </g>
+
+  <!-- Subtitle - FOREGROUND -->
+  <g style="filter: drop-shadow(0 2px 12px rgba(0, 0, 0, 0.5));">
+    <text x="600" y="185" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="400" fill="url(#subtitleGradient)" style="animation: slideIn 1.2s ease-out;">
+      Curated SaaS Platforms • Open-Source Projects • VDI • DaaS • MicroVMs • Hypervisors
+    </text>
+  </g>
+
+  <!-- Animated badge pills - FOREGROUND -->
+  <g style="animation: slideIn 1.4s ease-out;">
+    <!-- Badge 1 -->
+    <g transform="translate(380, 205)">
+      <rect x="0" y="0" width="110" height="28" rx="14" fill="#1f6feb" opacity="0.9" style="filter: drop-shadow(0 2px 8px rgba(31, 111, 235, 0.4));">
+        <animate attributeName="opacity" values="0.9;1;0.9" dur="3s" repeatCount="indefinite"/>
+      </rect>
+      <text x="55" y="19" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="white">Type-1 Hypervisors</text>
+    </g>
+    
+    <!-- Badge 2 -->
+    <g transform="translate(510, 205)">
+      <rect x="0" y="0" width="90" height="28" rx="14" fill="#a371f7" opacity="0.9" style="filter: drop-shadow(0 2px 8px rgba(163, 113, 247, 0.4));">
+        <animate attributeName="opacity" values="0.9;1;0.9" dur="3s" repeatCount="indefinite" begin="0.5s"/>
+      </rect>
+      <text x="45" y="19" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="white">KVM/QEMU</text>
+    </g>
+    
+    <!-- Badge 3 -->
+    <g transform="translate(620, 205)">
+      <rect x="0" y="0" width="70" height="28" rx="14" fill="#f78166" opacity="0.9" style="filter: drop-shadow(0 2px 8px rgba(247, 129, 102, 0.4));">
+        <animate attributeName="opacity" values="0.9;1;0.9" dur="3s" repeatCount="indefinite" begin="1s"/>
+      </rect>
+      <text x="35" y="19" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="white">VDI/DaaS</text>
+    </g>
+    
+    <!-- Badge 4 -->
+    <g transform="translate(710, 205)">
+      <rect x="0" y="0" width="95" height="28" rx="14" fill="#3fb950" opacity="0.9" style="filter: drop-shadow(0 2px 8px rgba(63, 185, 80, 0.4));">
+        <animate attributeName="opacity" values="0.9;1;0.9" dur="3s" repeatCount="indefinite" begin="1.5s"/>
+      </rect>
+      <text x="47.5" y="19" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="white">MicroVMs</text>
+    </g>
+    
+    <!-- Badge 5 -->
+    <g transform="translate(825, 205)">
+      <rect x="0" y="0" width="125" height="28" rx="14" fill="#d29922" opacity="0.9" style="filter: drop-shadow(0 2px 8px rgba(210, 153, 34, 0.4));">
+        <animate attributeName="opacity" values="0.9;1;0.9" dur="3s" repeatCount="indefinite" begin="2s"/>
+      </rect>
+      <text x="62.5" y="19" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="white">Remote Desktop</text>
+    </g>
+  </g>
+
+  <!-- Bottom shimmer line -->
+  <g opacity="0.6">
+    <rect x="200" y="260" width="800" height="2" fill="url(#textGradient)">
+      <animateTransform attributeName="transform" type="translate" values="-1000,0; 1200,0" dur="3s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Version/Date indicator - FOREGROUND -->
+  <text x="1150" y="290" text-anchor="end" font-family="system-ui, sans-serif" font-size="11" font-weight="400" fill="#6e7681" opacity="0.8">Updated: December 2026</text>
+</svg>
