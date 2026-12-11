@@ -4,7 +4,7 @@
 
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
 <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-<a href="https://github.com/ishandutta2007/Awesome-Server-Desktop-Virtualization/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Server-Desktop-Virtualization?style=flat-square&logo=github&color=gold" alt="GitHub Stars"/></a>
+<a href="https://github.com/ishandutta2007/Awesome-Server-Desktop-Virtualization/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Server-Desktop-Virtualization?style=flat-square&logo=github&color=gold" alt="GitHub_Stars"/></a>
 <a href="https://github.com/ishandutta2007/Awesome-Server-Desktop-Virtualization/forks"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Server-Desktop-Virtualization?style=flat-square&logo=github&color=blue" alt="GitHub Forks"/></a>
 <a href="https://github.com/ishandutta2007/Awesome-Server-Desktop-Virtualization/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Server-Desktop-Virtualization?style=flat-square&logo=github&color=red" alt="GitHub Issues"/></a>
 <a href="https://github.com/ishandutta2007/Awesome-Server-Desktop-Virtualization/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Server-Desktop-Virtualization?style=flat-square&color=green" alt="License"/></a>
@@ -49,9 +49,9 @@ The **Server & Desktop Virtualization market** is estimated at **$15–20 billio
 
 ## 🌟 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Star badges link to each project's stargazers page.*
+*Sorted by GitHub_Stars (descending). Stars_Badges link to each project's stargazers page.*
 
-| # | Project | ⭐ Stars | Description |
+| # | Project | ⭐ GitHub_Stars | Description |
 |---|---------|---------|-------------|
 | 1 | **[firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker)** | [![Stars](https://img.shields.io/github/stars/firecracker-microvm/firecracker?style=social)](https://github.com/firecracker-microvm/firecracker/stargazers) | AWS's Rust-based microVM technology launching secure, minimal-overhead VMs in milliseconds for cloud-native multi-tenant workloads. |
 | 2 | **[rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)** | [![Stars](https://img.shields.io/github/stars/rustdesk/rustdesk?style=social)](https://github.com/rustdesk/rustdesk/stargazers) | Fast, self-hosted open-source remote desktop with end-to-end encryption for virtual desktops and endpoints. |
@@ -80,7 +80,7 @@ The **Server & Desktop Virtualization market** is estimated at **$15–20 billio
 
 ### 🔧 Additional Strong Open-Source Options
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | **[cockpit-project/cockpit](https://github.com/cockpit-project/cockpit)** | [![Stars](https://img.shields.io/github/stars/cockpit-project/cockpit?style=social)](https://github.com/cockpit-project/cockpit/stargazers) | Lightweight web UI for managing libvirt/KVM VMs on Linux servers (with `cockpit-machines`). |
 | **[virt-manager/virt-manager](https://github.com/virt-manager/virt-manager)** | [![Stars](https://img.shields.io/github/stars/virt-manager/virt-manager?style=social)](https://github.com/virt-manager/virt-manager/stargazers) | Classic desktop GUI for KVM/QEMU VM management over libvirt. |
@@ -97,8 +97,8 @@ Contributions welcome! 🎉
 2. **Create** a feature branch (`git checkout -b feature/amazing-addition`)
 3. **Add** your entry following the existing format:
    - SaaS: Include specific pricing, free tier/trial limits, company size
-   - Open-Source: Include GitHub repo link, star badge, description
-4. **Sort** tables appropriately (SaaS by company revenue desc, OSS by stars desc)
+   - Open-Source: Include GitHub repo link, Stars_Badge, description
+4. **Sort** tables appropriately (SaaS by company revenue desc, OSS by GitHub_Stars desc)
 5. **Commit** (`git commit -m 'Add: [Platform/Project Name]'`)
 6. **Push** and open a **Pull Request**
 
